@@ -1,0 +1,52 @@
+<!DOCTYPE html> <!-- informatie dat pagina HTML gebruikt -->
+<html> <!-- Alles wat in de website zit en alle eigenschappen van de website zitten onder de HTML-tag -->
+    <head> <!-- metadata gegevens houder -->
+        <link rel="stylesheet" href="CSS/nogpt.css"> <!-- activering CSS code -->
+        <link rel="icon" type="image/x-icon" href="Images/mainpage icon.webp">
+        <title> An AI-less Website </title>
+        <meta charset="utf-8">
+        <style>
+
+            @font-face {
+                font-family: 'OOTFont';
+                src: url(Miscellanous/chiarostd_b.otf);
+            }
+    
+            head {
+                font-family: 'OOTFont';
+            }
+
+            body {
+                font-family: 'OOTFont';
+            }
+
+        </style>
+        <div>
+            <div class="dropdown">
+                <button id="MenuBTN" class="dropbtn" style="color: #fff;" > Menu </button>
+                <div class="dropdown-content">
+                    <a href="index.html" style="color:#fff"> &nbsp; Home </a>
+                    <a href="binairstelsel.html" style="color:#fff"> &nbsp; Binary Systems </a>
+                    <a href="colormodels.html" style="color: #fff;"> &nbsp; Color Models </a>
+                    <a href="compression.html" style="color: #fff;"> &nbsp; File Compression </a>
+                </div>
+            </div>
+        </div>
+    </head>
+    <body>
+        <div class="header"> 
+            <h1> Ayrik's Website </h1>
+        </div>
+        <div class="main">
+            <h2> An AI-less Website </h2>
+            <img id="Image1" src="Images/zelda35.jpg" alt="There SHOULD've been an image of the box art here. Sucks you're not able to see it!"> 
+            <br>
+            <p> Hi, I'm Ayrik, I live in The Netherlands and I'd like to welcome you to my website! I originally designed it to revolve around Breaking Bad, then the release of the remake of The Legend of Zelda: Ocarina of Time, and then just my own thing where'll I'll goof off to my heart's content. If you hadn't caught on, I am a massive fan of The Legend of Zelda and Breaking Bad. Aside from Zelda and Breaking Bad, I love Avatar: The Last Airbender, Chemistry and Biology! </p>
+            <br>
+            <br>
+            <p>  </p>
+        </div>
+        <button id="IMGBTN" onclick="document.getElementById('Image1').src = 'Images/zelda35.jpg'"> Previous </button>
+        <button id="IMGBTN" onclick="document.getElementById('Image1').src = 'Images/BrBaposter.jpg'"> Next </button>
+    </body>
+</html>
