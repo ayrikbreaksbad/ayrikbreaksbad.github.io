@@ -29,12 +29,12 @@ body {
 
 }
 
-#Image1 {
-    float: left;
-    left: 10px;
-    margin-right: 10px;
-    width: 700px;
-    height: 400px;
+#ImageAI1 {
+    float: right;
+    right: 10px;
+    margin-left: 10px;
+    width: 350px;
+    height: 200px;
 
 }
 
