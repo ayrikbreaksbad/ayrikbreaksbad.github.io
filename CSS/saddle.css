@@ -3,8 +3,8 @@ img {
     height: 390px;
 }
 
-body {
-    background-image: url('Images/BG_Epona.png');
+body{
+    background-image: url("../Images/BG_Epona.png");
     background-repeat: no-repeat;
     background-size: 100%;
 }
