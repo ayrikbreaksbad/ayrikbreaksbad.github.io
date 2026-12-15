@@ -1,0 +1,51 @@
+<!DOCTYPE html> <!-- informatie dat pagina HTML gebruikt -->
+<html> <!-- Alles wat in de website zit en alle eigenschappen van de website zitten onder de HTML-tag -->
+    <head> <!-- metadata gegevens houder -->
+        <link rel="stylesheet" href="CSS/styles.css"> <!-- activering CSS code -->
+        <link rel="icon" type="image/x-icon" href="Images/mainpage icon.webp"> <!-- zorgt ervoor dat de webpage in de lijst van tabs een uniek icoontje krijgt -->
+        <title> Ayrik's Website </title> <!-- zorgt ervoor dat de webpage een titel krijgt in de lijst van browsertabs -->
+        <meta charset="utf-8"> <!-- zorgt ervoor dat de character encoding van de website met UTF-8 is gedaan, wat standaard/gewoonlijk is voor veel (HTML-)websites  -->
+        <style>
+
+            @font-face { 
+                font-family: 'OOTFont';
+                src: url(Miscellanous/chiarostd_b.otf); 
+            }
+            
+            head {
+                font-family: 'OOTFont';
+            }
+
+            body {
+                font-family: 'OOTFont';
+            }
+
+        </style> <!-- dit is net een stukje CSS-file in HTML, de "style" atribuut kan visuele eigenschappen van de HTML-website behandelen, zoals een CSS-file ook doet; hierboven heb ik de HTML-website zijn body een bepaalde unieke font gegeven met het instellen van een "font-face" en een "font-family", die leiden naar een font die zoals in de Misc folder staat -->
+        <div> <!-- stelt een "division" op -->
+            <div class="dropdown"> <!-- stelt een division op voor de dropdown menu-->
+                <button id="MenuBTN" class="dropbtn" style="color: #fff;" > Menu </button> <!-- hoverbare knop voor de menu hetzelf -->
+                <div class="dropdown-content">
+                    <a href="binairstelsel.html" style="color:#fff"> &nbsp; Binary Systems </a>
+                    <a href="colormodels.html" style="color: #fff;"> &nbsp; Color Models </a>
+                    <a href="compression.html" style="color: #fff;"> &nbsp; File Compression </a>
+                    <a href="AI.html" style="color: #fff;"> &nbsp; AI-less Website </a>
+                </div> <!-- alle knoppen hierboven zijn knoppen naar andere websites -->
+            </div>
+        </div>
+    </head>
+    <body>
+        <div class="header"> 
+            <h1> Ayrik's Website </h1>
+        </div>
+        <div class="main">
+            <h2> Home (Welcome to my website!) </h2>
+            <img id="Image1" src="Images/zelda35.jpg" alt="There SHOULD've been an image of the box art here. Sucks you're not able to see it!"> 
+            <br>
+            <p> Hi, I'm Ayrik, I live in The Netherlands and I'd like to welcome you to my website! I originally designed it to revolve around Breaking Bad, then the release of the remake of The Legend of Zelda: Ocarina of Time, and then just my own thing where'll I'll goof off to my heart's content. If you hadn't caught on, I am a massive fan of The Legend of Zelda and Breaking Bad. Aside from Zelda and Breaking Bad, I love Avatar: The Last Airbender, Chemistry and Biology! </p>
+            <br>
+            <br>
+            <p> I hope you enjoy my website! </p>
+        <button id="IMGBTN" onclick="document.getElementById('Image1').src = 'Images/zelda35.jpg'"> Previous </button>
+        <button id="IMGBTN" onclick="document.getElementById('Image1').src = 'Images/BrBaposter.jpg'"> Next </button>
+    </body>
+</html>
